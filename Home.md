@@ -7,6 +7,10 @@ Here is a demo:
 https://github.com/user-attachments/assets/de8cc459-adf7-46a4-a9c8-fe2fa0889a26
 
 
+and a screenshot:
+
+![No blur with rounded corners](https://github.com/l-const/shortcuts-overlay/blob/main/assets/corner-radius-clipping-no-blur.png)
+
 ## Troubleshooting:
 
 ```
@@ -43,15 +47,16 @@ font_size = 11.0
 # Enable/disable blur effect for frosted glass appearance
 # Default: true
 apply-blur = true
-
+# values: bottom, top, topleft, topright, bottomleft, bottomright
 anchor = "center"
 
-
+# in pixles
 width = 1200
 
-
+# in pixles
 height = 800
-
+# in pixels
+corner_radius = 16.0
 
 
 ```
