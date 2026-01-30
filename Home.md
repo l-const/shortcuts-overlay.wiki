@@ -12,3 +12,46 @@ https://github.com/user-attachments/assets/de8cc459-adf7-46a4-a9c8-fe2fa0889a26
 ```
 RUST_LOG=debug  shortcuts-overlay
 ```
+
+
+## Configuration:
+
+```toml
+# Shortcuts Overlay Configuration File
+#
+# This is an example configuration file. To use it, copy it to:
+# ~/.config/shortcuts-overlay/overlay-config.toml
+#
+# Example:
+#   mkdir -p ~/.config/shortcuts-overlay
+#   cp overlay-config.toml ~/.config/shortcuts-overlay/overlay-config.toml
+
+
+# Background color in hex format (RGB)
+# Default: "#000000" (black)
+# Example frosted glass dark: "#32373C"
+background_color = "#32373C"
+
+# Text color in hex format (RGB)
+# Default: "#ffffff" (white)
+text_color = "#ffffff"
+
+# Font size in pixels
+# Default: 9.0
+# Recommended range: 8.0-13
+font_size = 11.0
+# Enable/disable blur effect for frosted glass appearance
+# Default: true
+apply-blur = true
+
+anchor = "center"
+
+
+width = 1200
+
+
+height = 800
+
+
+
+```
