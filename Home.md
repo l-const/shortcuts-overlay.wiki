@@ -20,6 +20,13 @@ RUST_LOG=debug  shortcuts-overlay
 
 ## Configuration:
 
+Example: purple background color with different dimensions:
+
+![Purple background two columns](https://github.com/l-const/shortcuts-overlay/blob/main/assets/purple-background-two-columns.png)
+
+
+You can adjust the relevant values on the **overlay-config.toml** and the overlay's appearance will change on the next draw/invocation.
+
 ```toml
 # Shortcuts Overlay Configuration File
 #
