@@ -1,6 +1,7 @@
-# Welcome to the shortcuts-overlay wiki!
-
-
+<h1 align="center">Welcome to the shortcuts-overlay wiki! </h1>
+<div align="center">
+ <img src="https://github.com/l-const/shortcuts-overlay/blob/main//logo.svg"><img/>
+</div>
 Here is a demo:
 
 
